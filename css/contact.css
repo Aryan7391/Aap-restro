@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #71b7e6, #9b59b6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.contact {
+    max-width: 900px;
+    width: 100%;
+    background: #fff;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact .content {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.contact .content h2 {
+    font-size: 36px;
+    font-weight: 600;
+    color: #333;
+}
+
+.contact .content p {
+    font-size: 14px;
+    color: #666;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.contactInfo {
+    flex-basis: 48%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contactInfo .box {
+    display: flex;
+    gap: 20px;
+    background: #f4f4f4;
+    padding: 20px;
+    border-radius: 8px;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contactInfo .box .icon {
+    font-size: 30px;
+    color: #9b59b6;
+}
+
+.contactInfo .box .text h3 {
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.contactInfo .box .text p {
+    font-size: 14px;
+    color: #666;
+}
+
+.contactForm {
+    flex-basis: 48%;
+}
+
+.contactForm h2 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.contactForm .inputBox {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.contactForm .inputBox input, .contactForm .inputBox textarea {
+    width: 100%;
+    padding: 10px;
+    background: #f4f4f4;
+    border: none;
+    outline: none;
+    resize: none;
+    font-size: 16px;
+    color: #333;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contactForm .inputBox textarea {
+    height: 120px;
+}
+
+.contactForm .inputBox span {
+    position: absolute;
+    top: 50%;
+    left: 10px;
+    color: #666;
+    font-size: 16px;
+    pointer-events: none;
+    transform: translateY(-50%);
+    transition: 0.5s;
+}
+
+.contactForm .inputBox input:focus ~ span, .contactForm .inputBox textarea:focus ~ span,
+.contactForm .inputBox input:valid ~ span, .contactForm .inputBox textarea:valid ~ span {
+    top: -5px;
+    color: #9b59b6;
+    font-size: 12px;
+}
+
+.contactForm .inputBox input[type="submit"] {
+    background: #9b59b6;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 10px;
+    transition: background 0.3s ease;
+}
+
+.contactForm .inputBox input[type="submit"]:hover {
+    background: #8e44ad;
+}
+
+/* Media queries for responsiveness */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .contactInfo, .contactForm {
+        flex-basis: 100%;
+    }
+}
